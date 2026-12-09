@@ -1,40 +1,69 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Mohamed ElBassat. AI researcher and engineer, Alexandria University. Re-identification, open-set recognition, multilingual NLI. 1st place, AnimalCLEF 2026." src="assets/banner-light.svg" width="100%">
+  <img alt="Mohamed ElBassat. AI researcher and engineer. Re-identification, open-set recognition, multilingual NLI. Alexandria University, M.I.A AI." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
-  <a href="https://orcid.org/0009-0006-3917-1319"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0006--3917--1319-A6CE39?style=flat-square&logo=orcid&logoColor=white"></a>
-  <a href="https://huggingface.co/bassatbassat"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-bassatbassat-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
-  <a href="https://www.kaggle.com/mohamedbassat"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-mohamedbassat-20BEFF?style=flat-square&logo=kaggle&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/mohamed-bassat-18487a2b5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Mohamed_Bassat-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.researchgate.net/profile/Mohamed-Bassat"><img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-profile-00CCBB?style=flat-square&logo=researchgate&logoColor=white"></a>
-  <a href="mailto:mohamed77bassat@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-mohamed77bassat@gmail.com-555?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="https://scholar.google.com/citations?user=cHdwvRsAAAAJ&hl=en"><img alt="Google_Scholar" src="https://img.shields.io/badge/Google_Scholar-papers-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1B2130"></a>
+  <a href="https://orcid.org/0009-0006-3917-1319"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0006--3917--1319-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1B2130"></a>
+  <a href="https://huggingface.co/bassatbassat"><img alt="Hugging_Face" src="https://img.shields.io/badge/Hugging_Face-bassatbassat-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=1B2130"></a>
+  <a href="https://www.kaggle.com/mohamedbassat"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-mohamedbassat-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=1B2130"></a>
+  <a href="https://www.linkedin.com/in/mohamed-bassat-18487a2b5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1B2130"></a>
+  <a href="mailto:mohamed77bassat@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hi-F2AA3C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1B2130"></a>
 </p>
 
-I study computer science at Alexandria University and build models that tell individuals apart: the same animal across camera traps, the same person across cameras it has never seen. I co-lead competition teams in [M.I.A AI](https://github.com/MIA-AI-Team), and I ship the whole thing: the model, the paper, and the code that reproduces it.
+I build models that tell individuals apart: the same animal across camera traps, the same person across cameras it has never seen. I study computer science at Alexandria University, co-lead competition teams in [M.I.A AI](https://github.com/MIA-AI-Team), and ship the whole thing: the model, the paper, and the code that reproduces it.
 
 **Now:** multilingual, direction-aware natural language inference (English, Spanish, Basque) with open LLMs, for SemEval-2027.
 
-## Wins
+<a href="https://www.kaggle.com/competitions/animal-clef-2026/leaderboard">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wins-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wins-light.svg">
+  <img alt="1st place at AnimalCLEF 2026 (CVPR × CLEF) and 1st on the Fawry AI 2025 Kaggle leaderboard." src="assets/wins-light.svg" width="100%">
+</picture>
+</a>
 
-| | Competition | Task |
-|:--|:--|:--|
-| **1st** | [AnimalCLEF 2026](https://www.kaggle.com/competitions/animal-clef-2026/leaderboard) · CVPR × CLEF | Open-set re-identification of individual animals across species. Team co-lead. [Solution](https://github.com/MIA-AI-Team/AnimalCLEF26) |
-| **1st** | Fawry AI Competition 2025 · Kaggle leaderboard | Face re-identification and pedestrian tracking. [Solution](https://github.com/MIA-AI-Team/Fawry-Surveillance-Competition) |
+## Selected work
 
-## Papers
+<a href="https://mia-ai-team.github.io/ApexID-Hierarchical-Learning-for-Multi-Species-Animal-Re-Identification-Official-Repo/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apexid-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/apexid-light.svg">
+  <img alt="ApexID: hierarchical learning for multi-species animal re-identification. arXiv 2026, co-first author." src="assets/apexid-light.svg" width="100%">
+</picture>
+</a>
+<p align="right"><sub><a href="https://arxiv.org/abs/2611.29723">arXiv</a> · <a href="https://mia-ai-team.github.io/ApexID-Hierarchical-Learning-for-Multi-Species-Animal-Re-Identification-Official-Repo/">project page</a> · <a href="https://github.com/MIA-AI-Team/ApexID-Hierarchical-Learning-for-Multi-Species-Animal-Re-Identification-Official-Repo">code</a> · <a href="https://huggingface.co/datasets/Made-In-Alexandria-AI/ApexID-Dataset">dataset</a> · <a href="https://huggingface.co/Made-In-Alexandria-AI">encoders</a></sub></p>
 
-**ApexID: Hierarchical Learning for Multi-Species Animal Re-Identification** · 2026 · co-first author<br>One loss learns identities and animal categories together, trained on 132,533 images from 19 public datasets; three released encoders.<br>[arXiv](https://arxiv.org/abs/2611.29723) · [Project page](https://mia-ai-team.github.io/ApexID-Hierarchical-Learning-for-Multi-Species-Animal-Re-Identification-Official-Repo/) · [Code](https://github.com/MIA-AI-Team/ApexID-Hierarchical-Learning-for-Multi-Species-Animal-Re-Identification-Official-Repo) · [Dataset](https://huggingface.co/datasets/Made-In-Alexandria-AI/ApexID-Dataset)
+<a href="https://arxiv.org/abs/2608.02469">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/animalclef-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/animalclef-light.svg">
+  <img alt="Calibrated similarity and graph clustering for open-set animal re-identification, the AnimalCLEF 2026 winning method. arXiv 2026, first author." src="assets/animalclef-light.svg" width="100%">
+</picture>
+</a>
+<p align="right"><sub><a href="https://arxiv.org/abs/2608.02469">arXiv</a> · <a href="https://github.com/MIA-AI-Team/AnimalCLEF26">code</a> · <a href="https://huggingface.co/datasets/bassatbassat/animalclef2026-segmented">dataset</a> · <a href="https://huggingface.co/bassatbassat/miewid-finetuned-arcface">ArcFace MiewID</a> · <a href="https://huggingface.co/bassatbassat/Finetuned_MiewIDv3_Sphereface2_focalhead">SphereFace2 MiewID</a></sub></p>
 
-**Calibrated Similarity and Graph Clustering for Open-Set Animal Re-Identification** · 2026 · first author<br>The AnimalCLEF 2026 winning method: fine-tuned MiewID backbones, calibrated WildFusion similarities and Chinese Whispers clustering.<br>[arXiv](https://arxiv.org/abs/2608.02469) · [Code](https://github.com/MIA-AI-Team/AnimalCLEF26) · [Dataset](https://huggingface.co/datasets/bassatbassat/animalclef2026-segmented)
+<a href="https://bassat-bassat.github.io/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/personreid-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/personreid-light.svg">
+  <img alt="Beyond in-domain discrimination for person re-ID: ArcFace reaches 44.8 mAP on four unseen benchmarks, +4.2 over the FastReID default. Accepted at ICIPS." src="assets/personreid-light.svg" width="100%">
+</picture>
+</a>
+<p align="right"><sub><a href="https://bassat-bassat.github.io/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo/">project page</a> · <a href="https://github.com/BASSAT-BASSAT/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo">code</a> · <a href="https://huggingface.co/reid-research-hub">checkpoints</a></sub></p>
 
-**Beyond In-Domain Discrimination for Person Re-ID** · accepted at ICIPS<br>One recipe trained on nine sources (782k images), tested on four benchmarks never seen in training: ArcFace reaches 44.8% mAP, +4.2 over the FastReID default.<br>[Project page](https://bassat-bassat.github.io/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo/) · [Code](https://github.com/BASSAT-BASSAT/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo) · [Checkpoints](https://huggingface.co/reid-research-hub)
+<a href="https://v-rush.vercel.app/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vrush-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/vrush-light.svg">
+  <img alt="V-Rush: a browser workbench for reproducible computer-vision pipelines. Zenodo DOI, live demo." src="assets/vrush-light.svg" width="100%">
+</picture>
+</a>
+<p align="right"><sub><a href="https://v-rush.vercel.app/">live demo</a> · <a href="https://github.com/BASSAT-BASSAT/V_Rush">code</a> · <a href="https://doi.org/10.5281/zenodo.23137374">DOI</a></sub></p>
 
-**V-Rush: an interactive workbench for reproducible computer-vision pipelines** · 2026 · software, first author<br>OpenCV operations, ONNX inference, feature matching and video Re-ID annotation in one browser workspace.<br>[Live demo](https://v-rush.vercel.app/) · [Code](https://github.com/BASSAT-BASSAT/V_Rush) · [DOI](https://doi.org/10.5281/zenodo.23137374)
-
-## Projects
+## More projects
 
 | Project | What it does | Built with |
 |:--|:--|:--|
@@ -44,10 +73,6 @@ I study computer science at Alexandria University and build models that tell ind
 | [Clamp Detection](https://github.com/BASSAT-BASSAT/Clamp-Detection) | Detects clamps in workshop video, from frame extraction to a fine-tuned detector | YOLO11, Roboflow |
 | [Shell from scratch](https://github.com/BASSAT-BASSAT/Shell-From-Scratch) | A Unix shell with pipes, redirection, background jobs and signal handling | C, POSIX |
 
-## Datasets on Hugging Face
+**Datasets on Hugging Face:** [TVPReid](https://huggingface.co/datasets/bassatbassat/TVPReid) (text-to-video person retrieval, mirror) · [GroOT-MOT17 tracklets](https://huggingface.co/datasets/bassatbassat/GroOT-MOT17) · [AnimalCLEF 2026, segmented](https://huggingface.co/datasets/bassatbassat/animalclef2026-segmented) · [UCF shoplifting, VLM fine-tune pack](https://huggingface.co/datasets/bassatbassat/shoplifting-vlm-finetune-ucf)
 
-[TVPReid](https://huggingface.co/datasets/bassatbassat/TVPReid) (text-to-video person retrieval, mirror) · [GroOT-MOT17 tracklets](https://huggingface.co/datasets/bassatbassat/GroOT-MOT17) · [AnimalCLEF 2026, segmented](https://huggingface.co/datasets/bassatbassat/animalclef2026-segmented) · [UCF shoplifting, VLM fine-tune pack](https://huggingface.co/datasets/bassatbassat/shoplifting-vlm-finetune-ucf)
-
-## Tools
-
-Python · PyTorch · Hugging Face Transformers and PEFT · FastReID · OpenCV · ONNX · FastAPI · React and TypeScript · Docker · C and C++
+**Tools:** Python · PyTorch · Hugging Face Transformers and PEFT · FastReID · OpenCV · ONNX · FastAPI · React and TypeScript · Docker · C and C++
