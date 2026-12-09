@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Mohamed ElBassat. AI researcher and engineer. Re-identification, open-set recognition, multilingual NLI. Alexandria University, M.I.A AI." src="assets/banner-light.svg" width="100%">
+  <img alt="Mohamed ElBassat. AI researcher and engineer. Computer vision, NLP and representation learning. Alexandria University, M.I.A AI." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
@@ -13,7 +13,7 @@
   <a href="mailto:mohamed77bassat@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-say_hi-F2AA3C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1B2130"></a>
 </p>
 
-I build models that tell individuals apart: the same animal across camera traps, the same person across cameras it has never seen. I study computer science at Alexandria University, co-lead competition teams in [M.I.A AI](https://github.com/MIA-AI-Team), and ship the whole thing: the model, the paper, and the code that reproduces it.
+I work across computer vision, NLP and representation learning: learning embeddings that recognise animals and people they were never trained on, retrieving video from a sentence, and reasoning over text in several languages with open LLMs. I study computer science at Alexandria University, co-lead competition teams in [M.I.A AI](https://github.com/MIA-AI-Team), and ship the whole thing: the model, the paper, and the code that reproduces it.
 
 **Now:** multilingual, direction-aware natural language inference (English, Spanish, Basque) with open LLMs, for SemEval-2027.
 
@@ -21,7 +21,7 @@ I build models that tell individuals apart: the same animal across camera traps,
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wins-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/wins-light.svg">
-  <img alt="1st place at AnimalCLEF 2026 (CVPR × CLEF) and 1st on the Fawry AI 2025 Kaggle leaderboard." src="assets/wins-light.svg" width="100%">
+  <img alt="1st place at AnimalCLEF 2026 (CVPR × CLEF) and 3rd place at the Fawry AI Competition 2025." src="assets/wins-light.svg" width="100%">
 </picture>
 </a>
 
@@ -54,6 +54,15 @@ I build models that tell individuals apart: the same animal across camera traps,
 </a>
 <p align="right"><sub><a href="https://bassat-bassat.github.io/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo/">project page</a> · <a href="https://github.com/BASSAT-BASSAT/Beyond-In-Domain-Discrimination-For-Person-Re-ID-Official-Repo">code</a> · <a href="https://huggingface.co/reid-research-hub">checkpoints</a></sub></p>
 
+<a href="https://github.com/BASSAT-BASSAT/Benchmarking-Video-Image-language-models-for-Tracklet-retrieval-">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shawaf-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/shawaf-light.svg">
+  <img alt="Text-to-tracklet retrieval: find a person's video track from a sentence. A zero-shot benchmark of vision-language models, with two datasets on Hugging Face." src="assets/shawaf-light.svg" width="100%">
+</picture>
+</a>
+<p align="right"><sub><a href="https://github.com/BASSAT-BASSAT/Benchmarking-Video-Image-language-models-for-Tracklet-retrieval-">code</a> · <a href="https://huggingface.co/datasets/bassatbassat/TVPReid">TVPReid</a> · <a href="https://huggingface.co/datasets/bassatbassat/GroOT-MOT17">GroOT-MOT17</a></sub></p>
+
 <a href="https://v-rush.vercel.app/">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/vrush-dark.svg">
@@ -67,11 +76,10 @@ I build models that tell individuals apart: the same animal across camera traps,
 
 | Project | What it does | Built with |
 |:--|:--|:--|
-| [SHAWAF tracklet retrieval](https://github.com/BASSAT-BASSAT/Benchmarking-Video-Image-language-models-for-Tracklet-retrieval-) | Finds a pedestrian's video track from a text description; benchmarks IRRA, SigLIP 2, Perception Encoder and InternVideo2 zero-shot | PyTorch, Qdrant, Gradio |
 | [CLINITO](https://github.com/BASSAT-BASSAT/clinito) · [live](https://clinito.vercel.app) | Medical copilot: segments X-ray, MRI and CT with SAM 3, answers with retrieval over medical literature, by text or voice | SAM 3, RAG, Convex |
 | [AI Smart Home](https://github.com/BASSAT-BASSAT/Ai_Smart_Home) | ESP32 sensors, MQTT and a voice agent that answers questions about the home's history | ESP32, LangChain, Supabase, Docker |
-| [Clamp Detection](https://github.com/BASSAT-BASSAT/Clamp-Detection) | Detects clamps in workshop video, from frame extraction to a fine-tuned detector | YOLO11, Roboflow |
-| [Shell from scratch](https://github.com/BASSAT-BASSAT/Shell-From-Scratch) | A Unix shell with pipes, redirection, background jobs and signal handling | C, POSIX |
+| [Arabic mental-health sentiment](https://github.com/BASSAT-BASSAT/Mental_Health_Sentiment_analysis) | Flags distress in Arabic patient messages: fine-tuned BERT against an XGBoost baseline | PyTorch, BERT, XGBoost |
+| [Neural machine translation](https://github.com/BASSAT-BASSAT/Neural_translation_task_MIA) | French-to-English encoder-decoder Transformer built from scratch, 67.56 BLEU | PyTorch |
 
 **Datasets on Hugging Face:** [TVPReid](https://huggingface.co/datasets/bassatbassat/TVPReid) (text-to-video person retrieval, mirror) · [GroOT-MOT17 tracklets](https://huggingface.co/datasets/bassatbassat/GroOT-MOT17) · [AnimalCLEF 2026, segmented](https://huggingface.co/datasets/bassatbassat/animalclef2026-segmented) · [UCF shoplifting, VLM fine-tune pack](https://huggingface.co/datasets/bassatbassat/shoplifting-vlm-finetune-ucf)
 
