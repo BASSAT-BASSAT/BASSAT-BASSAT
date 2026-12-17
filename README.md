@@ -72,6 +72,9 @@ I work across computer vision, NLP and representation learning: learning embeddi
 </a>
 <p align="right"><sub><a href="https://v-rush.vercel.app/">live demo</a> · <a href="https://github.com/BASSAT-BASSAT/V_Rush">code</a> · <a href="https://doi.org/10.5281/zenodo.23137374">DOI</a></sub></p>
 
+**[Hyper3-CLIP: hierarchy-conditioned hyperbolic vision-language training](https://arxiv.org/abs/2608.29313)** · ECCV 2026 Beyond Euclidean Workshop, co-author. A CLIP-style dual encoder whose embeddings live on a hyperboloid of learned curvature, trained with hyperbolic entailment over a caption hierarchy; at inference it is a standard dual encoder with no extra cost.
+<p align="right"><sub><a href="https://arxiv.org/abs/2608.29313">arXiv</a> · <a href="https://github.com/BASSAT-BASSAT/hyper3-clip">code</a> · <a href="https://hyper3labs.github.io/Hyperbolic_Blog_Post/series/hyperbolic-geometry/">blog series</a></sub></p>
+
 ## More projects
 
 | Project | What it does | Built with |
