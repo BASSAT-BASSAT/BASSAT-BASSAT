@@ -94,8 +94,9 @@ I work across computer vision, NLP and representation learning: learning embeddi
 
 ## Writing
 
-- [From human faces to wildlife: understanding animal re-identification](https://medium.com/@mohamedelbassat/from-human-faces-to-wildlife-understanding-animal-re-identification-78caba7f9bd0) (Medium)
-- [Inside animal re-ID: exploring the models that recognize individual animals](https://medium.com/@seifelkerdany11/inside-animal-re-id-exploring-the-models-that-recognize-individual-animals-38bb9b5654d7) (Medium)
+- [Animal re-ID series](https://medium.com/@mohamedelbassat/list/animal-reid-series-f784c6548e5e) (Medium, 2 parts)
+  1. [From human faces to wildlife: understanding animal re-identification](https://medium.com/@mohamedelbassat/from-human-faces-to-wildlife-understanding-animal-re-identification-78caba7f9bd0)
+  2. [Inside animal re-ID: exploring the models that recognize individual animals](https://medium.com/@seifelkerdany11/inside-animal-re-id-exploring-the-models-that-recognize-individual-animals-38bb9b5654d7)
 - [Hyperbolic geometry for machine learning](https://hyper3labs.github.io/Hyperbolic_Blog_Post/series/hyperbolic-geometry/) (series, hyper³labs)
 
 **Tools:** Python · PyTorch · Hugging Face Transformers and PEFT · FastReID · OpenCV · ONNX · FastAPI · React and TypeScript · Docker · C and C++
