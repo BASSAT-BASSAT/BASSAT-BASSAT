@@ -83,4 +83,10 @@ I work across computer vision, NLP and representation learning: learning embeddi
 
 **Datasets on Hugging Face:** [TVPReid](https://huggingface.co/datasets/bassatbassat/TVPReid) (text-to-video person retrieval, mirror) · [GroOT-MOT17 tracklets](https://huggingface.co/datasets/bassatbassat/GroOT-MOT17) · [AnimalCLEF 2026, segmented](https://huggingface.co/datasets/bassatbassat/animalclef2026-segmented) · [UCF shoplifting, VLM fine-tune pack](https://huggingface.co/datasets/bassatbassat/shoplifting-vlm-finetune-ucf)
 
+## Writing
+
+- [From human faces to wildlife: understanding animal re-identification](https://medium.com/@mohamedelbassat/from-human-faces-to-wildlife-understanding-animal-re-identification-78caba7f9bd0) (Medium)
+- [Inside animal re-ID: exploring the models that recognize individual animals](https://medium.com/@seifelkerdany11/inside-animal-re-id-exploring-the-models-that-recognize-individual-animals-38bb9b5654d7) (Medium)
+- [Hyperbolic geometry for machine learning](https://hyper3labs.github.io/Hyperbolic_Blog_Post/series/hyperbolic-geometry/) (series, hyper³labs)
+
 **Tools:** Python · PyTorch · Hugging Face Transformers and PEFT · FastReID · OpenCV · ONNX · FastAPI · React and TypeScript · Docker · C and C++
